@@ -46,7 +46,7 @@
         "ts-loader": "^1.2.2",
         "typescript": "^2.3.3",
         "webpack": "^1.13.3",
-        "webpack-dev-middleware": "^1.8.4",
+        "webpack-dev-middleware": "^7.4.6",
         "webpack-fail-plugin": "^1.0.4",
         "webpack-hot-middleware": "^2.13.2",
         "webpack-notifier": "^1.2.1"
